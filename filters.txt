@@ -1,0 +1,10 @@
+www.savemyexams.com##.my-4.UpsellBannerV2_banner__WZXe0.p-4.rounded-3.bg-body-secondary.Card_card__JupYk.Wrapper_wrapper__GnBU0
+www.savemyexams.com##.px-sm-3.px-2.justify-content-center.btn-primary.btn
+www.savemyexams.com##.DownloadRibbon_wrapper__so48d
+www.savemyexams.com##.FeatureSliderCTA_container__1Rqfu
+www.savemyexams.com##.ModalHeader_header__qBR3S
+www.savemyexams.com##.modal-body.py-0.Modal_modalBody__js7vR
+www.savemyexams.com##.modal-footer.Modal_modalFooter__5mgu3
+www.savemyexams.com##.Modal_modalContent__LdyPm.Modal_content__7vVYK.modal-content
+www.savemyexams.com##.show.modal.fade
+www.savemyexams.com##.show.Modal_backdrop__gI11D.modal-backdrop.fade
